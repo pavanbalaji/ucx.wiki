@@ -1,8 +1,8 @@
-== What is this page about? ==
+## What is this page about?
 
 This page contains the current status of the proposal for API changes required for predefined and user-defined (derived) datatypes in UCX.
 
-=== Predefined Datatypes ===
+### Predefined Datatypes
 
 UCX current has the following datatypes defined:
 
@@ -59,7 +59,7 @@ The following optional types are defined, which would only be available when the
 * UCP_DATATYPE___FLOAT128
 
 
-=== User-defined datatypes ===
+### User-defined datatypes
 
 This part of the proposal adds the following new routines for creating user-defined datatypes.
 
