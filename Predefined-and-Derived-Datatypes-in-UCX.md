@@ -91,4 +91,16 @@ int ucp_type_create_resized(ucp_datatype_t oldtype, intptr_t lb, uintptr_t exten
 int ucp_type_create_subarray(int ndims, const int *array_of_sizes, const int *array_of_subsizes,
                              const int *array_of_starts, ucp_subarray_order_e order, ucp_datatype_t oldtype,
                              ucp_datatype_t *newtype);
+
+int ucp_type_free(ucp_datatype_t type);
+```
+
+The following utility functions would also be added:
+
+```
+int ucp_type_get_size(ucp_datatype_t type, uintptr_t * size);
+
+int ucp_type_get_true_extent(ucp_datatype_t type, intptr_t * lb, uintptr_t * extent);
+
+int ucp_type_get_extent(ucp_datatype_t type, intptr_t * lb, uintptr_t * extent);
 ```
