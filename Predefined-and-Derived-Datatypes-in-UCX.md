@@ -71,23 +71,24 @@ int ucp_type_create_vector(int count, int blocklength, int stride, ucp_datatype_
 int ucp_type_create_hvector(int count, int blocklength, intptr_t stride, ucp_datatype_t oldtype,
                             ucp_datatype_t *newtype);
 
-int ucp_type_create_indexed_block(int count, int blocklength, const int *array_of_displacements,
+int ucp_type_create_indexed_block(int count, int blocklength, const int *array_of_displs,
                                   ucp_datatype_t oldtype, ucp_datatype_t *newtype);
 
-int ucp_type_create_hindexed_block(int count, int blocklength, const intptr_t *array_of_displacements,
+int ucp_type_create_hindexed_block(int count, int blocklength, const intptr_t *array_of_displs,
                                    ucp_datatype_t oldtype, ucp_datatype_t *newtype);
 
-int ucp_type_create_indexed(int count, const int *array_of_blocklengths, const int *array_of_displacements,
+int ucp_type_create_indexed(int count, const int *array_of_blocklengths, const int *array_of_displs,
                             ucp_datatype_t oldtype, ucp_datatype_t *newtype);
 
-int ucp_type_create_hindexed(int count, const int *array_of_blocklengths, const intptr_t *array_of_displacements,
+int ucp_type_create_hindexed(int count, const int *array_of_blocklengths, const intptr_t *array_of_displs,
                              ucp_datatype_t oldtype, ucp_datatype_t *newtype);
 
-int ucp_type_create_struct(int count, const int *array_of_blocklengths, const intptr_t *array_of_displacements,
+int ucp_type_create_struct(int count, const int *array_of_blocklengths, const intptr_t *array_of_displs,
                            ucp_datatype_t *array_of_types, ucp_datatype_t *newtype);
 
 int ucp_type_create_resized(ucp_datatype_t oldtype, intptr_t lb, uintptr_t extent, ucp_datatype_t *newtype);
 
 int ucp_type_create_subarray(int ndims, const int *array_of_sizes, const int *array_of_subsizes,
-                               const int *array_of_starts, ucp_subarray_order_e order, ucp_datatype_t oldtype, ucp_datatype_t *newtype);
+                             const int *array_of_starts, ucp_subarray_order_e order, ucp_datatype_t oldtype,
+                             ucp_datatype_t *newtype);
 ```
