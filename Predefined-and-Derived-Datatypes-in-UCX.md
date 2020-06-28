@@ -11,7 +11,7 @@ UCX current has the following datatypes defined:
 * UCP_DATATYPE_IOV
 * UCP_DATATYPE_GENERIC
 
-This part of the proposal adds the following additional datatypes.  Each UCX type corresponds to its natural C type counterpart.
+This part of the proposal adds the following additional datatypes (each UCX type corresponds to its natural C type counterpart):
 
 * UCP_DATATYPE_CHAR
 * UCP_DATATYPE_UNSIGNED_CHAR
