@@ -16,7 +16,6 @@ This part of the proposal adds the following additional datatypes (each UCX type
 * UCP_DATATYPE_CHAR
 * UCP_DATATYPE_UNSIGNED_CHAR
 * UCP_DATATYPE_WCHAR_T
-
 * UCP_DATATYPE_INT
 * UCP_DATATYPE_UNSIGNED
 * UCP_DATATYPE_SHORT
@@ -33,11 +32,9 @@ This part of the proposal adds the following additional datatypes (each UCX type
 * UCP_DATATYPE_UINT16_T
 * UCP_DATATYPE_UINT32_T
 * UCP_DATATYPE_UINT64_T
-
 * UCP_DATATYPE_FLOAT
 * UCP_DATATYPE_DOUBLE
 * UCP_DATATYPE_LONG_DOUBLE
-
 * UCP_DATATYPE_BYTE (will deprecate UCP_DATATYPE_CONTIG)
 
 Additionally the following pair types are defined:
